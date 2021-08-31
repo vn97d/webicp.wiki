@@ -6,8 +6,7 @@
 ![](https://github.com/vn97d/webicp/blob/main/doc/Screenshot%20(53).png)
 ## 4. After cloning the repository ,open the repository in the explorer and create a new text file webicp.txt
 ![](https://github.com/vn97d/webicp/blob/main/doc/Screenshot%20(54).png)
-## 5. The changes made in the repository are reflected in the github desktop . 
-## commit to main - changes will commit 
+## 5. The changes made in the repository are reflected in the github desktop -commit to main - changes will commit 
 ![](https://github.com/vn97d/webicp/blob/main/doc/Screenshot%20(55).png)
 ## 6. push to origin - the changes will get pushed to base 
 ![](https://github.com/vn97d/webicp/blob/main/doc/Screenshot%20(56).png)
